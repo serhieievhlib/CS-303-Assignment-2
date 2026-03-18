@@ -1,0 +1,47 @@
+Single Linked List
+How to compile and run
+Open project
+Navigate to “src/Main.java”
+Click an green run button in main class
+Output will be in console
+Design
+A generic singly linked list built from scratch.
+Uses a private inner Node<T> class holding data and next pointer
+Maintains head, tail, and size instance variables
+Methods head and tail allow O(1) add/remove at both ends
+When list is empty getFirst and getLast and removeFirst and removeLast throw NoSuchElementException
+
+Stack backed by ArrayList
+How to compile and run
+Open project
+Navigate to “src/Main.java”
+Click an green run button in main class
+Output will be in console
+Design
+ A stack of integers backed by an ArrayList<Integer>
+ End of ArrayList is a top of stack (Last In First Out)
+ Method push is list.add() in arraylist
+ Method pop and peek operating on list.get(list.size()-1)
+ Method pop and peek will throw EmptyStackException if stack is empty
+
+sample output
+Is empty: true
+First: 20
+Last: 40
+Find 99 at index: 2
+Remove index 2: true
+Find 99 after remove: 4
+removeFirst: 20
+removeLast: 40
+Remove index 99: false
+Is empty: false
+
+IntStack Test
+Is empty: true
+Size: 4
+Pop: 40
+Peek: 30
+Average: 20.0
+Is empty: false
+
+
